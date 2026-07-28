@@ -60,6 +60,7 @@ Building scalable, high-performance web applications with modern frontend techno
 - GitHub Actions
 - Docker
 - Vercel
+- Railway
 
 ### Tools
 
@@ -100,7 +101,7 @@ Building scalable, high-performance web applications with modern frontend techno
 
 - 💼 LinkedIn: https://www.linkedin.com/in/niranjan-jathar-5a53b1229/
 - 🌐 Portfolio: https://niranjan-react.vercel.app
-- 📧 Email: your-email@example.com
+- 📧 Email: niranjan.jathar@gmail.com
 
 ---
 
